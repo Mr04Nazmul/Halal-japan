@@ -2,7 +2,7 @@
   "attribution": "Contains data from Open Food Facts (https://world.openfoodfacts.org), made available under the Open Database License.",
   "license": "ODbL-1.0",
   "scope": "en:japan country tags only; not proof of availability or halal certification",
-  "record_count": 3588,
+  "record_count": 3849,
   "records": [
     {
       "code": "0023363371242",
@@ -89,6 +89,34 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "0037600542708",
+      "product_name": "SPAM",
+      "brands": "SPAM",
+      "quantity": "340g",
+      "ingredients_text": "Pork with ham,Mechanically separated chicken,Water, sault ,etc",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796628779,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/0037600542708",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "0037600840019",
+      "product_name": "SPAM Less Sodium",
+      "brands": "Hormel Foods",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796629112,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/0037600840019",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "0039745005513",
       "product_name": "ごぼうにんじんミックス",
       "brands": "神戸物産",
@@ -165,7 +193,7 @@
       "quantity": "",
       "ingredients_text": "PIZZA CRUST (ENRICHED UNBLEACHED WHEAT FLOUR, WHEAT FLOUR, NIACIN, IRON AS FERROUS SULFATE, THIAMINE MONONITRATE, ENZYME, RIBOFLAVIN, FOLIC ACID), WATER, YEAST, HYDROGENATED SOYBEAN OIL, SUGAR, SOYBEAN OIL, SALT, LEAVENING, BAKING SODA, SODIUM ALUMINUM PHOSPHATE, PASTEURIZED PART SKIM MILK, CHEDDAR CHEESE (MILK, CHEESE CULTURES, SALT, ENZYMES), WHEY POWDER (A MILK DERIVATIVE), GARLIC POWDER, CHEESE CULTURE, BUTTERMILK SOLIDS, GUAR GUM, MALTED BARLEY FLOUR, DEXTROSE, XANTHAN GUM, CATEM, ENZYME, SODIUM PHOSPHATE, LACTIC ACID, ASCORBIC ACID, SHREDDED CHEDDAR JACK (CHEDDAR CHEESE, PASTEURIZED MILK, CHEESE CULTURE, SALT, ENZYMES, COLOR ADDED), MONTEREY JACK CHEESE (PASTEURIZED MILK, CHEESE CULTURE, SALT, ENZYMES), POTATO STARCH, POWDERED CELLULOSE, NATAMYCIN, SAUSAGE GRAVY (WATER, PORK SAUSAGE, SEASONING [SALT, NATURAL SPICES, SUGAR, MONOSODIUM GLUTAMATE], GRAVY MIX [FOOD STARCH-MODIFIED, PALM OIL, MALTODEXTRIN, ENRICHED BLEACHED FLOUR, WHEAT FLOUR, NIACIN, REDUCED IRON, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID], SALT, CORN SYRUP SOLIDS, SUGAR, BLACK PEPPER, HIGH OLEIC SUNFLOWER OIL, SODIUM CASEINATE, HYDROLYZED VEGETABLE PROTEIN [CORN, SOY,",
       "country_tag": "en:japan",
-      "last_modified_t": 1794936958,
+      "last_modified_t": 1796826975,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/00472593",
       "license": "ODbL-1.0",
@@ -341,6 +369,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "0096619235810",
+      "product_name": "ケトルチップス　ピンクソルト",
+      "brands": "カークランド",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796799636,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/0096619235810",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "0096619533602",
       "product_name": "Organic Quinoa",
       "brands": "Kirkland Signature",
@@ -392,6 +434,34 @@
       "last_modified_t": 1797431151,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/0117384004798",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "0196633846051",
+      "product_name": "Cream Cheese",
+      "brands": "Kirkland Signature",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796913176,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/0196633846051",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "0200011000000",
+      "product_name": "プチクロワッサン (ゴマ)",
+      "brands": "社会福祉法人はるにれの里",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796979099,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/0200011000000",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -462,6 +532,20 @@
       "last_modified_t": 1791806620,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/0201330412796",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "0201372202799",
+      "product_name": "桜島どりの肝煮込み",
+      "brands": "ライフコーポレーション",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796726513,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/0201372202799",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -1069,6 +1153,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "0205806701575",
+      "product_name": "おつまみ枝豆（小パック）",
+      "brands": "ハローズ",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796827863,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/0205806701575",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "0205894802406",
       "product_name": "出雲おはぎ（きなこ）",
       "brands": "ハローズ",
@@ -1092,6 +1190,20 @@
       "last_modified_t": 1797229687,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/0207375002992",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "0207680303906",
+      "product_name": "胡麻油香る国産鶏レバーのねぎ塩和え",
+      "brands": "ライフコーポレーション",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796886993,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/0207680303906",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -1531,6 +1643,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "0214091105982",
+      "product_name": "鮭と妙義まいたけバター醤油",
+      "brands": "ヤオコー",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796649294,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/0214091105982",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "0214551003988",
       "product_name": "さんま塩焼き",
       "brands": "イオン",
@@ -1783,6 +1909,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "0220185104175",
+      "product_name": "味付かつおたたき（ガーリックペッパー・生食用）",
+      "brands": "サミット",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796986592,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/0220185104175",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "0220185304582",
       "product_name": "味付かつおたたき（ガーリックペッパー・生食用）",
       "brands": "サミット",
@@ -1792,6 +1932,20 @@
       "last_modified_t": 1791868534,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/0220185304582",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "0220289504581",
+      "product_name": "レンジ調理!さけのちゃんちゃん焼き風",
+      "brands": "サミットオリジナル",
+      "quantity": "",
+      "ingredients_text": "酸化防止剤(V.C)、増粘剤(加工デンプン)(一部にさけ・大豆・ゼラチンを含む)",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796887791,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/0220289504581",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -1918,6 +2072,34 @@
       "last_modified_t": 1796036457,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/0220569205160",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "0220570702986",
+      "product_name": "さけハラスの西京焼",
+      "brands": "サミット",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796901302,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/0220570702986",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "0220575904064",
+      "product_name": "殻ごと食べられるえびの塩にんにく焼",
+      "brands": "",
+      "quantity": "124g",
+      "ingredients_text": "調味料(アミノ酸等)、増粘多糖類、酸味料、酸化防止剤(V/C、亜硫酸塩)、香料(一部にえび・かに・小麦・乳成分・ごま・大豆・鶏肉・豚肉・ゼラチンを含む)",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796887392,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/0220575904064",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -2119,6 +2301,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "0222610503904",
+      "product_name": "鶏ももねぎ塩チキン",
+      "brands": "ライフコーポレーション",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796887054,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/0222610503904",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "0222610503997",
       "product_name": "鶏ももねぎ塩チキン",
       "brands": "ライフコーポレーション",
@@ -2226,6 +2422,20 @@
       "last_modified_t": 1791932718,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/0226962702503",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "0228540402638",
+      "product_name": "一口いか磯辺フライ",
+      "brands": "ライフコーポレーション",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796673483,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/0228540402638",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -3267,6 +3477,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "0246996503518",
+      "product_name": "チキンと里いもの味噌だれ和え",
+      "brands": "ライフコーポレーション",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796673550,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/0246996503518",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "0247880602294",
       "product_name": "青森県産長芋のおつまみ唐揚げ 少量",
       "brands": "ライフコーポレーション",
@@ -3402,6 +3626,20 @@
       "last_modified_t": 1793783070,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/0248252201688",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "0248305201788",
+      "product_name": "キャラメルとくるみのデニッシュ",
+      "brands": "",
+      "quantity": "",
+      "ingredients_text": "バン生地(小麦粉、マーガリン、砂糖、その他)(国内製造)、キャラメルシロップ(果糖ぶどう糖液糖、砂糖、水あめ、脱脂濃縮乳、チョコレート、その他)、クルミ、油脂加工食品(植物油脂、粉末状大豆たん白)、粉糖(グラニュ糖、コーンスターチ)/炭酸Ca、増粘多糖類、乳化剤、香料、V.C、甘味料(スクラロース)、酵素、酸化防止剤(V.E)、カロチン色素(一部にくるみ・小麦・卵・乳成分・大豆を含む)",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796727418,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/0248305201788",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -3687,6 +3925,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "0249842902831",
+      "product_name": "三角春巻（海老入り）",
+      "brands": "ライフコーポレーション",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796767262,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/0249842902831",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "0249934005372",
       "product_name": "ボイルまついか姿スライス生食用",
       "brands": "カスミ",
@@ -3738,6 +3990,20 @@
       "last_modified_t": 1793589523,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/0251126605987",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "0251334001601",
+      "product_name": "牛乳風味のカスタードパン",
+      "brands": "PLANT",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796885844,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/0251334001601",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -4135,6 +4401,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "0261663403847",
+      "product_name": "イカの唐揚げ",
+      "brands": "カスミ",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796640177,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/0261663403847",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "0261780003142",
       "product_name": "まるごといか唐揚げ",
       "brands": "中部フーズ",
@@ -4354,6 +4634,20 @@
       "last_modified_t": 1792039492,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/0268992703983",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "0269035702505",
+      "product_name": "ナポリ風トマトのシンプルピザ",
+      "brands": "東光ストア",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796823805,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/0269035702505",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -4597,6 +4891,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "0271248004963",
+      "product_name": "まぐろたたき",
+      "brands": "THE FISH TANAKA",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796725111,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/0271248004963",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "0271282102984",
       "product_name": "おつまみ炭火焼きいか",
       "brands": "マルハチ",
@@ -4704,6 +5012,20 @@
       "last_modified_t": 1791695850,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/0274179903206",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "0276610009805",
+      "product_name": "和風だし",
+      "brands": "㈱紅貴庵",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796794845,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/0276610009805",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -4975,6 +5297,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "0285235204083",
+      "product_name": "柔らかロースの黒酢酢豚",
+      "brands": "フジマート",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796957650,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/0285235204083",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "0285244002502",
       "product_name": "ささげの味わいお赤飯",
       "brands": "イトーヨーカ堂",
@@ -4998,6 +5334,20 @@
       "last_modified_t": 1797075837,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/0286800103060",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "0288453301503",
+      "product_name": "三陸産さんま竜田揚 小",
+      "brands": "ベルジョイス",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796806328,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/0288453301503",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -5367,6 +5717,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "0402690016758",
+      "product_name": "瀬戸内レモン風味のタルタルフィッシュバーガー",
+      "brands": "オークワ",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796907376,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/0402690016758",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "0410000061206",
       "product_name": "刈谷さんのたまねぎ",
       "brands": "",
@@ -5432,6 +5796,20 @@
       "last_modified_t": 1793714427,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/0448228905804",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "0450000000218",
+      "product_name": "Merguez",
+      "brands": "Leclerc",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796629209,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/0450000000218",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -5577,6 +5955,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "0457597321160",
+      "product_name": "Keto Pizza Base",
+      "brands": "Best Diet",
+      "quantity": "2 x 90 g",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796630111,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/0457597321160",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "0457769070018",
       "product_name": "Mozzarella di bufala campana dop",
       "brands": "",
@@ -5633,6 +6025,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "0462115113929",
+      "product_name": "Huile de tournesol",
+      "brands": "",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796630440,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/0462115113929",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "0462469057474",
       "product_name": "Brochette de porc bio",
       "brands": "",
@@ -5642,6 +6048,20 @@
       "last_modified_t": 1797002579,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/0462469057474",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "0464556000004",
+      "product_name": "Tapenade olives vertes",
+      "brands": "Père Olive",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796629445,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/0464556000004",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -5670,6 +6090,20 @@
       "last_modified_t": 1791930625,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/0471101766957",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "0472339039998",
+      "product_name": "La brandade de morue",
+      "brands": "Briau",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796630704,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/0472339039998",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -6319,6 +6753,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "2010450101996",
+      "product_name": "いなり寿司 (6個入り)",
+      "brands": "マルキョウ",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796797912,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/2010450101996",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "2011607390119",
       "product_name": "梅と蒸し鶏のとろーり豆腐",
       "brands": "ファミマル KITCHEN",
@@ -6356,6 +6804,20 @@
       "last_modified_t": 1794096231,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/2012123013186",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "2013622405052",
+      "product_name": "トラウトサーモン切身（あごだし仕込み）",
+      "brands": "かじや水産",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796766742,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/2013622405052",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -6823,6 +7285,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "2091777200135",
+      "product_name": "山盛ナポリタン",
+      "brands": "セブン-イレブン",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796863460,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/2091777200135",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "2091917200520",
       "product_name": "スパイスカレーラーメン",
       "brands": "セブンイレブン",
@@ -6860,6 +7336,20 @@
       "last_modified_t": 1793847577,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/2091954301433",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "2092158200522",
+      "product_name": "ラメン",
+      "brands": "7",
+      "quantity": "14175g",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796721038,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/2092158200522",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -7145,6 +7635,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "2100000988563",
+      "product_name": "特選握り寿司 32貫",
+      "brands": "Kirkland Signature",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796802788,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/2100000988563",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "2100000996971",
       "product_name": "Salmon Bowl",
       "brands": "コストコ",
@@ -7224,6 +7728,20 @@
       "last_modified_t": 1792580783,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/2102774200162",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "2103452200559",
+      "product_name": "こうじ味噌マヨネーズ入り野菜スティック",
+      "brands": "711",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796967997,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/2103452200559",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -7350,6 +7868,20 @@
       "last_modified_t": 1793611122,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/2126780008802",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "2130791004838",
+      "product_name": "銀鮭腹身（甘口）",
+      "brands": "ベルクス",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796736250,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/2130791004838",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -7770,6 +8302,20 @@
       "last_modified_t": 1791714020,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/2317913617897",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "2321351002993",
+      "product_name": "揚げなすのあまから和え",
+      "brands": "万代",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796895433,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/2321351002993",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -8517,6 +9063,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "2537580010009",
+      "product_name": "冷凍銀鮭",
+      "brands": "ベルク",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796989338,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/2537580010009",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "2540582002996",
       "product_name": "塩レモンオリーブオイルで食べる。合鴨スライス",
       "brands": "Belc",
@@ -8568,6 +9128,34 @@
       "last_modified_t": 1791807298,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/2540721003495",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "2545715611304",
+      "product_name": "特製ハンバーグ",
+      "brands": "軽井沢 佐藤肉店",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796811976,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/2545715611304",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "2546797003629",
+      "product_name": "もちっとつるんじゅーしー水餃子 (大)",
+      "brands": "Belc",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796735171,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/2546797003629",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -8993,6 +9581,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "2683484903715",
+      "product_name": "ねぎ塩チキン",
+      "brands": "Kanemi Kitchen",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796787276,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/2683484903715",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "2683506801883",
       "product_name": "コクと旨味の鶏もも醤油唐揚げ",
       "brands": "ピアゴ",
@@ -9142,6 +9744,20 @@
       "last_modified_t": 1793448631,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/2710676102615",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "2716168902534",
+      "product_name": "いかのリング唐揚げ",
+      "brands": "イオン北海道",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796636894,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/2716168902534",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -9595,6 +10211,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "3011360031914",
+      "product_name": "Bouillon de Poule",
+      "brands": "Knorr",
+      "quantity": "150 g",
+      "ingredients_text": "salt, potato starch, vegetable fats (palm, fully hydrogenated palm), flavour enhancers: glutamate, sodium inosinate and guanylate, aromas, sugar, hen fat (chicken fat, antioxidant: rosemary extracts), extra virgin olive oil, chicken meat preparation (chicken meat: 1%, salt, antioxidant: rosemary extracts), onion1: 1%, yeast extract, spices and aromas (cegee : 0,3%, garlic1, parsley1: 0,1%, turmeric1), caramel, maltodextrin, may contain:   gluten, milk, mustard, egg, soy, 1 ingredients from sustainable agriculture: 1,4%,",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796718231,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/3011360031914",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "3023260030928",
       "product_name": "Salakis 100% Brebis",
       "brands": "Salakis",
@@ -9800,6 +10430,20 @@
       "last_modified_t": 1791752512,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/3523230065535",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "3871690001045",
+      "product_name": "Voćni mix",
+      "brands": "Gameha, Kikiriki",
+      "quantity": "80g",
+      "ingredients_text": "MRKVA, ŠEĆER, GLUKOZA, KIKIRIKI, LIMUNSKA KISELINA (E330), GROŽĐICE, SJEMENKE SUSAMA, KOKOS, AROMA",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796654012,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/3871690001045",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -10099,6 +10743,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4514603442212",
+      "product_name": "バンホーテン ココア",
+      "brands": "Van Houten",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796818063,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4514603442212",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4514603448917",
       "product_name": "コーヒー",
       "brands": "アサヒ飲料",
@@ -10169,6 +10827,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4514603483314",
+      "product_name": "メロンソーダ",
+      "brands": "Asahi",
+      "quantity": "",
+      "ingredients_text": "果糖ぶどう糖液糖(国内製造) メロン果汁、メロンシロップ/炭酸、酸味料、 香料、パプリカ色素、 ビタミンC、増粘剤(キサンタン)",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796964298,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4514603483314",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4514603483918",
       "product_name": "特濃三ツ矢 グレープスカッシュ",
       "brands": "アサヒ飲料",
@@ -10206,6 +10878,20 @@
       "last_modified_t": 1796219306,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4514603484311",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4514885061002",
+      "product_name": "Kinako mochi",
+      "brands": "",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796629107,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4514885061002",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -10645,6 +11331,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4525874125810",
+      "product_name": "味付け牛たん (味噌だれ)",
+      "brands": "GutsLAND",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796724231,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4525874125810",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4526205001292",
       "product_name": "Seasoned Soft Boiled Eggs",
       "brands": "7-Eleven",
@@ -10696,6 +11396,62 @@
       "last_modified_t": 1794298478,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4528355021380",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4528462309807",
+      "product_name": "魚卵入魚団子",
+      "brands": "友威",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796873601,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4528462309807",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4528480209301",
+      "product_name": "茅乃舎　和風だしスープ",
+      "brands": "茅乃舎",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796981541,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4528480209301",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4528480209363",
+      "product_name": "茅乃舎　洋風だしスープ",
+      "brands": "茅乃舎",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796981313,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4528480209363",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4528480209370",
+      "product_name": "乾燥スープ",
+      "brands": "久原本家",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796981438,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4528480209370",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -10813,6 +11569,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4531312001509",
+      "product_name": "クロサワ本舗謹製　ほしいも黄金プレミアム",
+      "brands": "クロサワ本舗",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796962865,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4531312001509",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4531408038075",
       "product_name": "即席和風めん",
       "brands": "こだわりの味協同組合",
@@ -10836,6 +11606,20 @@
       "last_modified_t": 1797078577,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4531714194069",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4532308000193",
+      "product_name": "オリオンビアチップとりかわ",
+      "brands": "はると",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796731373,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4532308000193",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -10911,6 +11695,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4532416700305",
+      "product_name": "Organic Quick Rolled Oats",
+      "brands": "Alishan",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796981413,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4532416700305",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4533339000329",
       "product_name": "丹波大納言",
       "brands": "たまだけん",
@@ -10948,6 +11746,20 @@
       "last_modified_t": 1791966346,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4534431818232",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4534431831460",
+      "product_name": "ホエイプロテイン カフェオレ風味",
+      "brands": "ゴールドジム",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796741952,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4534431831460",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -11317,6 +12129,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4542850009018",
+      "product_name": "オムそば",
+      "brands": "西川食品",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796904386,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4542850009018",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4543106000674",
       "product_name": "伝統のコンソメスープ",
       "brands": "富士屋ホテル",
@@ -11410,6 +12236,20 @@
       "last_modified_t": 1797222712,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4545120145737",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4545586788080",
+      "product_name": "Wholly Guacamole",
+      "brands": "",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796629068,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4545586788080",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -12059,6 +12899,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4549414673746",
+      "product_name": "いちごジャム",
+      "brands": "ベストプライス",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796715511,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4549414673746",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4549414673975",
       "product_name": "麦茶",
       "brands": "イオン",
@@ -12227,6 +13081,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4549414706352",
+      "product_name": "魚介乾製品",
+      "brands": "トップバリュ",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796637246,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4549414706352",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4549414707953",
       "product_name": "Honey Yogurt",
       "brands": "TopValu",
@@ -12236,6 +13104,20 @@
       "last_modified_t": 1792244128,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4549414707953",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4549414713640",
+      "product_name": "素焼き3種のミックスナッツ",
+      "brands": "トップバリュ",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796708243,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4549414713640",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -12395,6 +13277,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4549414732900",
+      "product_name": "3-Variety Lettuce",
+      "brands": "TOPVALU",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796868608,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4549414732900",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4549414733785",
       "product_name": "バーリアル グラン 5%",
       "brands": "",
@@ -12549,6 +13445,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4549414744613",
+      "product_name": "食パン",
+      "brands": "トップバリュ",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796699678,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4549414744613",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4549414755701",
       "product_name": "三色おこわ 赤飯・鶏・山菜",
       "brands": "TOPVALU",
@@ -12642,6 +13552,20 @@
       "last_modified_t": 1794893097,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4549737091296",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4549737093627",
+      "product_name": "もっちりとしたパニーニ てりやきチキン(1個)",
+      "brands": "ローソン",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796948505,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4549737093627",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -12745,13 +13669,27 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4549737216231",
+      "product_name": "つぶあんぱん",
+      "brands": "ローソン",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796943046,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4549737216231",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4549741159548",
       "product_name": "Mochi. こがねもち",
       "brands": "TOPVALU",
       "quantity": "",
       "ingredients_text": "",
       "country_tag": "en:japan",
-      "last_modified_t": 1793819772,
+      "last_modified_t": 1796629106,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4549741159548",
       "license": "ODbL-1.0",
@@ -12922,6 +13860,20 @@
       "last_modified_t": 1792015585,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4550012649569",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4550182051032",
+      "product_name": "Japanese Lolly with Plum",
+      "brands": "MUJI",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796744491,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4550182051032",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -13104,6 +14056,20 @@
       "last_modified_t": 1793523985,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4550723666282",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4550723710152",
+      "product_name": "塩チョコスティックパイ",
+      "brands": "無印良品",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796902477,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4550723710152",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -13300,6 +14266,20 @@
       "last_modified_t": 1791947139,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4560231252013",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4560261660383",
+      "product_name": "金芽ロウカット玄米",
+      "brands": "東洋ライス",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796689894,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4560261660383",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -13566,6 +14546,20 @@
       "last_modified_t": 1796217298,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4560409563286",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4560412015604",
+      "product_name": "日清のどん兵衛 おあげ風アイス",
+      "brands": "セブンイレブン",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796714225,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4560412015604",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -14467,6 +15461,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4570115960118",
+      "product_name": "Raw Garlic Olive Oil",
+      "brands": "BOATCAFE",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796699385,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4570115960118",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4570117923852",
       "product_name": "ハリーポッター刺繍缶バッチビスケット",
       "brands": "Bandai",
@@ -14532,6 +15540,20 @@
       "last_modified_t": 1792117162,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4570166692358",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4570166692990",
+      "product_name": "揚げない豚ヒレカツ フルーツチャツネ香る自家製ソース",
+      "brands": "DELIPICKS",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796896790,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4570166692990",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -15517,6 +16539,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4573119510150",
+      "product_name": "White Chia Seed",
+      "brands": "GreenDish",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796629683,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4573119510150",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4573155840518",
       "product_name": "ほいろ栗饅頭",
       "brands": "竹隆庵岡埜",
@@ -15615,6 +16651,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4573227360081",
+      "product_name": "はちみつ",
+      "brands": "north bee",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796726458,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4573227360081",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4573232861757",
       "product_name": "倉敷おからクッキー・スペシャル3種",
       "brands": "もとや",
@@ -15680,6 +16730,20 @@
       "last_modified_t": 1791724343,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4573265493772",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4573266758689",
+      "product_name": "バームクーヘン クリスマス限定パッケージ",
+      "brands": "クラブハリエ",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796771758,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4573266758689",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -15811,6 +16875,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4573490370534",
+      "product_name": "SAVE ソイプロテイン スーパープライス 大豆プレーン(1人前20g)",
+      "brands": "シング",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796731647,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4573490370534",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4573525945287",
       "product_name": "ダイストマト",
       "brands": "D-PRICE",
@@ -15937,6 +17015,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4573603860389",
+      "product_name": "トリプルチーズタルト",
+      "brands": "コストコホールセールジャパン",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796800549,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4573603860389",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4573697020225",
       "product_name": "Caramel Latte",
       "brands": "",
@@ -15946,6 +17038,20 @@
       "last_modified_t": 1793067728,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4573697020225",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4573697020287",
+      "product_name": "はちみつカリンのど飴ドリンク",
+      "brands": "Lotte",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796972566,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4573697020287",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -16030,6 +17136,20 @@
       "last_modified_t": 1794094474,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4580152671335",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4580164621748",
+      "product_name": "産直お米育ち豚の酢豚の素",
+      "brands": "山栄食品株式会社",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796803198,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4580164621748",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -16203,6 +17323,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4580330653429",
+      "product_name": "本鮪の和風ツナマヨ",
+      "brands": "AKOMEYA",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796877400,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4580330653429",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4580346093035",
       "product_name": "レーズンチョコ",
       "brands": "果実Veil",
@@ -16240,6 +17374,20 @@
       "last_modified_t": 1794918200,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4580346095282",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4580356400038",
+      "product_name": "唐揚・手羽中骨付(努努鶏)大",
+      "brands": "努努鶏",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796645888,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4580356400038",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -16497,6 +17645,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4580688633937",
+      "product_name": "はぐくむお出汁",
+      "brands": "アンファー",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796673543,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4580688633937",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4580695311750",
       "product_name": "バルクス　EAA9 パイナップル風味",
       "brands": "バルクス　レバレッジ",
@@ -16618,6 +17780,20 @@
       "last_modified_t": 1791949576,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4580755611622",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4580761400029",
+      "product_name": "ローゼルジャム",
+      "brands": "Mana",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796988185,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4580761400029",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -17435,6 +18611,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4582630774781",
+      "product_name": "美瑛生ベーグル",
+      "brands": "ホシノ天然酵母",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796864891,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4582630774781",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4582630782069",
       "product_name": "あんミルク",
       "brands": "ひだまりベーカリーぽかぽか",
@@ -17458,6 +18648,20 @@
       "last_modified_t": 1793454307,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4582671744262",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4582683346294",
+      "product_name": "冷凍アサイーボウル",
+      "brands": "Ease Up",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796899192,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4582683346294",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -17500,6 +18704,20 @@
       "last_modified_t": 1793057019,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4582713737498",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4582713737559",
+      "product_name": "ホエイプロテインナチュラルバナナ",
+      "brands": "オーガーメイド",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796946508,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4582713737559",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -17659,6 +18877,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4589414322251",
+      "product_name": "マヌカ燻製ナッツ(ミックスナッツ)",
+      "brands": "eatime",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796954008,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4589414322251",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4589414322398",
       "product_name": "海苔おかき",
       "brands": "eatime",
@@ -17696,6 +18928,20 @@
       "last_modified_t": 1792662521,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4589426709347",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4589474213513",
+      "product_name": "ドライフルーツチョコ 清見オレンジ",
+      "brands": "ファミマ",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796783897,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4589474213513",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -17855,6 +19101,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4589674900428",
+      "product_name": "Escalopes De Poulet",
+      "brands": "Picard",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796629074,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4589674900428",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4589674900466",
       "product_name": "チキンと緑の野菜のジェノベーゼ",
       "brands": "Picard",
@@ -17878,6 +19138,20 @@
       "last_modified_t": 1795069732,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4589676210464",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4589683739521",
+      "product_name": "さっぽろ恋しレモンケーキ",
+      "brands": "わらく堂",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796647637,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4589683739521",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -18107,6 +19381,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4589928228643",
+      "product_name": "ぽてろーる",
+      "brands": "みっふぃーおやつ堂",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796631197,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4589928228643",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4589947061313",
       "product_name": "モイストティチョコミント",
       "brands": "雪花青",
@@ -18130,6 +19418,20 @@
       "last_modified_t": 1797090370,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4589954910055",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4589998991829",
+      "product_name": "ザ・リアル　　ノンアルコールビール",
+      "brands": "ゲンキーオリジナル",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796759183,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4589998991829",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -18373,6 +19675,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4595556891241",
+      "product_name": "調理パン (ポテトサラダ)",
+      "brands": "吉田パン",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796690824,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4595556891241",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4595556891623",
       "product_name": "菓子パン（チョコナッツ）",
       "brands": "吉田屋",
@@ -18424,6 +19740,20 @@
       "last_modified_t": 1792299597,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4595558041408",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4595559873596",
+      "product_name": "ELECTROYTE DRINK MIX",
+      "brands": "Naturecan",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796982284,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4595559873596",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -18709,6 +20039,34 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4600375914399",
+      "product_name": "Пирожное бисквитное с молочной начиной",
+      "brands": "Барни",
+      "quantity": "150 г",
+      "ingredients_text": "Мука ПШЕНИЧНАЯ, сироп глюкозно-фруктозный, сахар, ЯЙЦА, масло рапсовое, вода, агент влагоудерживающий (глицерин), МОЛОКО сухое обезжиренное, МОЛОКО сухое цельное, какао-порошок, крахмал кукурузный, декстроза, разрыхлители (дигидропирофосфат натрия, гидрокарбонат натрия), соль, карбонат кальция, эмульгаторы (эфиры полиглицерина и жирных кислот, лецитин СОЕВЫЙ), регуляторы кислотности (карбонат калия, кислота лимонная), ароматизатор натуральный, загуститель (камедь гуаровая).",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796764603,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4600375914399",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4600495000019",
+      "product_name": "Супер контик шоколадный большой",
+      "brands": "Konti",
+      "quantity": "",
+      "ingredients_text": "YHY - вкус, Состав: мука пшеничная, жировая глазурь (сахар, жир кондитерский (пальмоядровое масло, пальмовое масло), какао-порошок какао-порошок, разрыхлители (гидрокарбонат натрия, карбонаты аммония), соль, сыворотка сухая молочная, эмульгатор лецитин соевый, шоколадная масса (сахар. серы, продукты яичные. Противопоказано при индивидуальной непереносимости к белку молока. Температура хранения (18±3)°С при относительной влажности воздуха не более 75%. Пищевая ценность 100 г продукта: белков вивалент масла какао (стеарни масла ши, фракция пальмового масла), ароматизатор), ароматизаторы, регулятор кислотности кислота лимонная. Может содержать орехи, арахис, кунжут и продукты их переработки, диоксид Актерлік май (пальма дәнінің майы, пальма майы), какао-ұнтақ, хош иістендіргіш), қант, кондитерлік май (пальма майы), сірне, какао-ұнтақ, қопсытка шатрий гидрок бонаты, аммоний калокалары), тұз, құрғақ сүт 1 эмульгатор соя лецитині, шоколад массасы (қант, үгітілген какао, какао майын ткандының баламасы (ши майының стеарині, пальма майының фракциясы), хоц якендіргіш), хош насаарпіштер, қышқылды Лимон қышқылы, Курамында жаңғақтар, жержаңғақ, күнжіт және олардынында өнімдері, күкірт диоксиді, жұмыртқа өнімдері болуы мүмкін. Ауаның аспайтын салыстырмалы ылғацылығында сақтау что, майы (пальма майы), шире, какао-порошогу, жумшарткычтар атрий гидрокарбоны, (1895) 6, 107 г өнім құрамында: ақуыз – 5,5 г, май - 24 г, көмірсутела. Кап құндылығы (құнарлылығы) – 2050 кДж (490 ккал). К. Шоколад даамы “Супер-Контик&quot; көп катмардуу лечных. Курамы: булан жап (как, ндитер тоң майы (пальма данегинин майы, пальма майы), какао-порошогу, жыт бергич), кг жайы, какао майдын ордуна колдонгон зат (ши майынын стеарини, газые кайынын факциясы), как сүт сары суусу, эмульгатор соя лецитини, шоколад массасы (кант, майдалангоч кака чкылдарды жөнгө салуучу лимон кычкылы. Курамында жаңгактар, жер жаңгактын, күнжүттү жана аларды кайра иштетүү азыктары, күкүрттүн диоксиди, хмуртка азыктары болушу, банын салыштырма нымдуулугу 75 % ашпаган жерде. 100 г азыктын азыктык баалуулугу: белоктор - 5,5 г, майлар - 24 г, углеводдор - 62 г. 100 г азыгы энергетикалык баалуулугу Калор - - ร - 2050 КДЖ IZ Sokolad dadı &quot;Super-Kontik&quot; peçenye-sendviçi. Tərkibi: buğda unu, yağlı şirəsi (şəkər, qənnadı yağı (palma özəyi yağı, paima yağı), kakao-tozu, aromatizator), sakar, qennadı yağı (palma yak fraa, yumşaldıcılar yanun lidrokarbonat, ammonium karbonatlar), duz, quru süd zərdabı, emulqator-soya lesitini, şokolad kütləsi (şəkər, döyülmüş kakao, kakao yağı, kakao yağının ekvivalerii și yağının stearini, pala havatizator), aroma, limon turşusu turşuluq tenzimləyicisi. Terkibinde fındıqlar, yerfındığı, küncüt və onların emalı məhsullari, kükürd dioksidi, yumurta məhsulları saxlaya biler. (1843) Clempest Marmoy uni, yog'li glazur para 100 q. Məhsulun qida deyeri: zülal - 5,5 q., yağ - 24 q., karbohidrat - 62 q. 100 q. Mehsulun enerji deyeri - 490 kkal / 2050 KJ. UZ Shokolad ta'mi &quot;Super-Kond falari), tuz, quruq saprichi soya lesitini emulgatori, shokolad massasi (shakar, qirilgan kakao, kakao moyi, kakao yog'i ekvivalenti (shi yog'i stearin, palma yog'i fraksiya), xushboylashtina qandolatchilik moyi (palma yadrosi yog'i, palma yog'i), kakao-kukuni, xushbo'ylashtiruvchi), shakar, qandolatchilik moyl (palma yog'l), shinnl, kakao-kukuni, yumshatroke Padring 100 g ozuqaviy qiymati: oqsillar - 5,5g, yog'lar - 24 g, uglevodlar - 62 g. Mahsulotning 100 g energetik qiymati - 490 kkal/2050 kJ. TJ Кулчақанд-сендвичи &quot;Супер-контик таъ kislotasi. Tarkibida yug'oqlar, yeryong'oq, kunjut va ulaming qayta ishlangan mahsulotlari, oltingugurt dioksidi, tuxum mahsulotlari bo'lishi mumkin. Havoning nisbly namigi 75 х арендори (шакар, равгани қаннодӣ (равғани магзи нахл, равгани нахл), хокаи какао, хушбуйкунанда), шакар, равгани қаннодӣ (равгани нахл), ширан, хокви какао, ковоккунандахо зардоби хушки ширӣ, эмулгатор леситини сояги, массаи шоколади (шакар, какаои молидашуда, равгани какао, эквиваленти равгани какао (стеарини равгани ши, фо групот мосуд ост. сафодор - 5,5 гр черба 2461 Танзимкунандам туркий чаксари лиму. Метавонад дар таркибаш чормагаҳо, чормаган замИНИ, кунчил ва махсулотҳои коркарди онҳоро, диоксиди сулфур, ма 00 г моти энергетика 100/2050 кЛ» прирость",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796764751,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4600495000019",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4600605032855",
       "product_name": "Йогурт питьевой",
       "brands": "Активиа",
@@ -18746,6 +20104,20 @@
       "last_modified_t": 1796996990,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4600605034125",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4600680028347",
+      "product_name": "Хрустящие палочки с корицей ЧурросВайб",
+      "brands": "Nestlé, GoodMix",
+      "quantity": "210 г",
+      "ingredients_text": "Пшеница (содержит глютен), сахар, кукуруза, крупа рисовая, крахмал кукурузный, масло подсолнечное, карбонат кальция, соль, корица молотая, краситель экстракт паприки, антиокислитель (токоферолы, концентрат смеси), ароматизаторы натуральные. Продукт может содержать молоко.",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796770601,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4600680028347",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -19185,6 +20557,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4607043162427",
+      "product_name": "Тунец филе",
+      "brands": "Sk",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796630252,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4607043162427",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4607048694947",
       "product_name": "Рожок с чёрной смородиной и вишней",
       "brands": "Вкусвилл",
@@ -19236,6 +20622,34 @@
       "last_modified_t": 1791739168,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4607060503449",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4607072772314",
+      "product_name": "Miel de tilleul",
+      "brands": "Berestoff Берестов",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796629400,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4607072772314",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4607138342543",
+      "product_name": "Масло подсолнечное рафинированое",
+      "brands": "Просто",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796629323,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4607138342543",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -19306,6 +20720,20 @@
       "last_modified_t": 1793547504,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4610085952765",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4613452043158",
+      "product_name": "Quinoa",
+      "brands": "Migros",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796630713,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4613452043158",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -19479,6 +20907,34 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4673443665141",
+      "product_name": "Pate a pizza  rectangulaire epaisse",
+      "brands": "Herta",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796630231,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4673443665141",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4680002311845",
+      "product_name": "Fit parad cornflakes",
+      "brands": "Fit parad",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796641093,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4680002311845",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4680012924639",
       "product_name": "Творожный сыр авокадо базилик тимьян",
       "brands": "Самокат",
@@ -19577,6 +21033,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4705456750207",
+      "product_name": "Aïoli du sud",
+      "brands": "Morin",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796629820,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4705456750207",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4710085121045",
       "product_name": "ヨーゴ フレッシュ ヨーグルト フレーバードリンク",
       "brands": "日本酒類販売株式会社",
@@ -19647,6 +21117,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4710126396630",
+      "product_name": "Black sesame oil",
+      "brands": "I mei",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796630321,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4710126396630",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4710174104294",
       "product_name": "蒜香青豆",
       "brands": "盛香珍",
@@ -19684,6 +21168,20 @@
       "last_modified_t": 1796563531,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4710925000257",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4710943107082",
+      "product_name": "Sesame oil",
+      "brands": "Sunright food",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796630654,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4710943107082",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -19773,6 +21271,48 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4711931034335",
+      "product_name": "Mochi kiwi",
+      "brands": "",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796629305,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4711931034335",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4711931036162",
+      "product_name": "Custard Mochi",
+      "brands": "",
+      "quantity": "",
+      "ingredients_text": "●產品名稱:卡士達麻糬(香蕉) 成份:麥芽糖、糯米、水、砂糖、羥丙基磷酸二 澱粉(粘稠劑)、人造奶油【植物油(大豆油)、甜味劑D-山梨醇、砂糖、水、米澱 粉、黏稠劑(微晶纖維素、鹿角菜膠)、脫脂奶粉、乳蛋白、香料、蛋白粉、全蛋 粉、食用色素(β-胡蘿蔔素)】、香蕉粉【麥芽糊精、凍乾香蕉片】、海藻糖、白巧 克力【砂糖、可可脂、全脂奶粉、大豆卵磷脂、香草萃取物】、棕櫚油、香料、胡 ·蘿蔔素萃取、食鹽、乳化劑(脂肪酸甘油酯)、己二烯酸鉀(防腐劑)、馬鈴薯澱粉 ●淨重量:110公克(3.8盎司)●保存期限/有效日期:標示於袋上 Product Name/Nom du Produit: Custard MochilRananal/Custard Machi/Rananal owder t te Sugar, ropylé Sucre, Eau, ne), e d'oeuf, dextrine, re de Cacao, NU Castant Mochi Brasmaak met Suiker en Zanto-90706 din Tasing Kidroxypropyl Water Suiker Verdikingsmiddel (E1442), Basiscrème (SOJAOLIE, Zoetstof (E420), Suiker, Rijstzetmeel, Verdikkingsmiddel (E460), Soybean Oil), E46 SAME SPOEDER Anfident (EX)] Bananepoeder (1.1%) [MALTODEXTRINE Betesdigte Baranicrocrystalline Trehalose Palmolie, Kleurstof (E160a), Zout, Emulgator (E471), Conserveermiddel (E202), Aardappelzetmeel. &quot;Trehalose is een bron 9 Albumen van glucose. Dit product kan sporen bevatten van granen, gluten, pinda's, noten, sesam, eieren, mango en melk. &quot;Bewaaradvies: Op een droge en koele plaats bewaren, vermijd direct zonlicht. Waarschuwing: Ter voorkoming van verstikking, gelieve goed te kauwen en voorsichtig te slider. Inhoud bevat een zakje droogmiddel. Houd uit de buurt van kinderen en het is niet geschikter (E471), voor consumptie. (FR) Mochi à la Crème Saveur Banane (avec Sucre et Édulcorants) Ingrédients: Sirop de Tapioca, Riz Gan Eau Sun Epant E1442), Crime de Base (rule de SOJA, Elcorant E42 Sucre, Anidin de R Epasan E40E408) Pure de Lait de SOJA, Ardent E, Poudre de Banane.18% MALTODEXTRINE Barane Lyophilisée Trehalose&quot; Huile de Palme, Arôme, Colorant (E160a), Sel Emulsifiant (E471), Conservateur (E202), Amidon de Pomme de Terme. &quot;Trehalose est une source de glucose. Ce produit peut contenir des traces de céréales, gluten, arachides, fruits à coque, sésame, ceufs, mangue et lait. &quot;Conseils de stockage: Conserver dans un endroit frais et sec, éviter la lumière directe du Soleil. Attention: Pour éviter l'étouffement, s'il vous plaît bien mächer et avaler doucement Contient sachet de absorbeur d'humidité Sil vous plait garder loin des enfants et il n'est pas adapté à la consommation. (DE) Custard Mochi Bananengeschmack (mit Zucker und Süßungsmittel Zutaten: Tapiokasirup Klebreis(28%), Wasser, Zucker, Verdickungsmittel (E1442), Grundcreme SOJAOL SUßstoff (E420), Zucker, Reisstärke, Verdickungsmittel (E460),E406) SOJAMIL CHPULVER Antioxidationsmittel (E306) Bananenpulver(1.16%) [MALTODEXTRIN, Gefriergetrocknete Banane), Trehalose&quot;, Palmöl, Farbstoff (E160a), Salz, Emulgator (E471), Konservierungsstoff (E202), Kartoffelstärke. &quot;Trehalose ist eine Glukosequelle. Dieses Produkt kann Spuren von Getreide, Gluten, Erdnüssen, Nüssen, Sesam, Eierm, Mango und Milch enthalten. &quot;Hinweise zur lagerung: Kühl und trocken lagem, aus direktem Sonnenlicht. Verwarnung: Um Ersticken zu verhindern, bitte richtig kauen und sanft schlucken. Enthält beutel trockenmittel. Bitte von Kindern fernhalten und es ist nicht für den Verzehr geeignet Importeur/ Importateur/ mporteur: Oriental Holding Europe Broekermeerstraat 135, 2131 AR Hoofddorp, The Netherlands. Tenminste Houdbaar Tot/ A Consommer de Préférence Avant le/ Mindestens Haltbar Bis: Zie achterzijde van de verpakking, Voir arrière de l'emballage, Siehe hinten der verpackung (DD/MM/YYYY) Voedingswaardevermelding/Déclaration Nutritionnelle/Nährwertdeklaration Netto Gewicht/",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796629562,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4711931036162",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "47119420",
+      "product_name": "10 crêpes au lait frais",
+      "brands": "",
+      "quantity": "500 g",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796629615,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/47119420",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4712839988478",
       "product_name": "威德高蛋白飲 草莓風味",
       "brands": "WEIDER",
@@ -19796,6 +21336,34 @@
       "last_modified_t": 1793196392,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4712867851461",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4712883832239",
+      "product_name": "Taiwan Mochi (Taro)",
+      "brands": "",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796629543,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4712883832239",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4712928343829",
+      "product_name": "Mochi",
+      "brands": "Kinoha",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796628757,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4712928343829",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -19843,6 +21411,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4716734097693",
+      "product_name": "Austernsauce",
+      "brands": "Lee Kum Kee",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796629472,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4716734097693",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4718942805985",
       "product_name": "Kokosdrink",
       "brands": "Albert Heijn Terra",
@@ -19852,6 +21434,20 @@
       "last_modified_t": 1796563464,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4718942805985",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4734035071648",
+      "product_name": "Galette bio de maïs",
+      "brands": "Lidl",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796630441,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4734035071648",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -19908,6 +21504,20 @@
       "last_modified_t": 1795129594,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4740012037767",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4740019769739",
+      "product_name": "Somersby apple",
+      "brands": "",
+      "quantity": "",
+      "ingredients_text": "water, apple juice concentrate, sugar, apple juice, carbon dioxide, acidifier: citric acid, preservative: E202, food coloring: E150c",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796629937,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4740019769739",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -20207,6 +21817,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4745010117480",
+      "product_name": "Bresaola",
+      "brands": "Casa Azzurra",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796628549,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4745010117480",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4750001011104",
       "product_name": "Lukss 87% tumšā šokolāde",
       "brands": "Laima",
@@ -20328,6 +21952,20 @@
       "last_modified_t": 1793429380,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4750174001797",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4750323103013",
+      "product_name": "Bulgur",
+      "brands": "",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796629819,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4750323103013",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -20613,6 +22251,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4770190143561",
+      "product_name": "Surimi sticks",
+      "brands": "Qualifisk",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796630355,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4770190143561",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4770207049732",
       "product_name": "Vilkiškiu jogurtas su šilauogėmis",
       "brands": "Vilkiškiu pieninė",
@@ -20865,6 +22517,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4770351712346",
+      "product_name": "Chia",
+      "brands": "",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796629180,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4770351712346",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4770471047151",
       "product_name": "Mozzarella",
       "brands": "Rokiskis",
@@ -20949,6 +22615,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4771544220518",
+      "product_name": "Chia seeds",
+      "brands": "Amrita",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796630506,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4771544220518",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4778003301573",
       "product_name": "Salmone affumicato",
       "brands": "",
@@ -20986,6 +22666,34 @@
       "last_modified_t": 1794066174,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4779030891662",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4779034811406",
+      "product_name": "Vegan Nuggets",
+      "brands": "Gourmet Green",
+      "quantity": "200g",
+      "ingredients_text": "45% rehüdreeritud NISU valke, riivsai (NISUJAHU, sool, pärm, vürtsid), NISUtärklis, sibul, päevalilleõli, NISUJAHU, SINEP (vesi, SINEPIseemned, äädikas, sool, suhkur, vürtsid), paksendaja (metüültselluloos) vürtsid, suhkur, sool, happesuse regulaator (sidrunhape), äädikas, looduslik lõhna - ja maitseaine, ürdid. Võib sisaldada soja jälgi.",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796745360,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4779034811406",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4779035852156",
+      "product_name": "Graines de courge",
+      "brands": "Plante superfood",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796630668,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4779035852156",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -21252,6 +22960,20 @@
       "last_modified_t": 1793099322,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4800054121227",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4800066700113",
+      "product_name": "Халва",
+      "brands": "Zolotoi Vek",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796629131,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4800066700113",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -21831,6 +23553,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4812664000298",
+      "product_name": "Chia Whole White",
+      "brands": "Prana Organic",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796630478,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4812664000298",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4812919404048",
       "product_name": "Extra Sharp Cheddar Cheese",
       "brands": "British Organic Dairy Co.",
@@ -21896,6 +23632,34 @@
       "last_modified_t": 1797003306,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4817593660018",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4820001314625",
+      "product_name": "ТОРЧИН",
+      "brands": "Torchyn",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796629102,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4820001314625",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4820002302973",
+      "product_name": "Zoological cookies",
+      "brands": "",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796756349,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4820002302973",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -22027,6 +23791,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4820077083425",
+      "product_name": "Sunflower oil - Диканька",
+      "brands": "",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796629982,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4820077083425",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4820134940920",
       "product_name": "Nüsse",
       "brands": "Homka",
@@ -22041,6 +23819,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4820175920318",
+      "product_name": "Bulgur",
+      "brands": "Attual",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796628665,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4820175920318",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4820179259162",
       "product_name": "Glads tom yum",
       "brands": "Glads",
@@ -22050,6 +23842,20 @@
       "last_modified_t": 1794070831,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4820179259162",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4820179682564",
+      "product_name": "Quinoa",
+      "brands": "Trapeza",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796629068,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4820179682564",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -22727,6 +24533,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4891130001199",
+      "product_name": "Oyster sauce",
+      "brands": "East West",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796630014,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4891130001199",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4891525016333",
       "product_name": "火腿蛋沙律三文治",
       "brands": "7-11",
@@ -22792,6 +24612,20 @@
       "last_modified_t": 1793770017,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4891962030848",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4893318633635",
+      "product_name": "Hi-Calcium Skimmed Milk",
+      "brands": "Kowloon Dairy",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796629820,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4893318633635",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -22918,6 +24752,34 @@
       "last_modified_t": 1792883757,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4897878160068",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4898118938317",
+      "product_name": "Dried Apricots",
+      "brands": "Select",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796629629,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4898118938317",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4899959017438",
+      "product_name": "Almond butter",
+      "brands": "Nutter",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796630295,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4899959017438",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -23077,6 +24939,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4901001643301",
+      "product_name": "あえてカレーハンバーグ、コーンバターライス",
+      "brands": "味の素",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796715952,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4901001643301",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4901001705115",
       "product_name": "タンパク質がしっかり捕れるスープ コーンクリーム",
       "brands": "Knorr, Ajinomoto",
@@ -23156,6 +25032,34 @@
       "last_modified_t": 1792416428,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4901002075422",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4901002118266",
+      "product_name": "Golden Curry",
+      "brands": "S&B",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796906515,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4901002118266",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4901002139087",
+      "product_name": "きゅうり加工品",
+      "brands": "S&B",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796866735,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4901002139087",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -23282,6 +25186,20 @@
       "last_modified_t": 1797127878,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4901002191320",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4901003080210",
+      "product_name": "ごぼうと鶏肉のしょうが煮",
+      "brands": "石井食品",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796986714,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4901003080210",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -23567,6 +25485,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4901018054466",
+      "product_name": "最中",
+      "brands": "アダチ製菓",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796899599,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4901018054466",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4901027990199",
       "product_name": "Japanese Green Tea with Jasmine",
       "brands": "OSK",
@@ -23688,6 +25620,20 @@
       "last_modified_t": 1797493760,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4901050138155",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4901053016207",
+      "product_name": "お好み海鮮",
+      "brands": "ライフ",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796794346,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4901053016207",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -23856,6 +25802,20 @@
       "last_modified_t": 1791767976,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4901085624401",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4901085630259",
+      "product_name": "Relax JASMINE 内容量:1L",
+      "brands": "販売者:(株)伊藤園",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796839139,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4901085630259",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -24150,6 +26110,20 @@
       "last_modified_t": 1793710238,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4901117131129",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4901117144037",
+      "product_name": "ぜんぎり大根",
+      "brands": "くらし良好",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796804066,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4901117144037",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -24785,6 +26759,34 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4901231522612",
+      "product_name": "豚角煮",
+      "brands": "伊藤ハム",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796961287,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4901231522612",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4901231528294",
+      "product_name": "冷凍牛肉煮込み",
+      "brands": "伊藤ハム",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796982793,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4901231528294",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4901231528300",
       "product_name": "贅沢肉鍋 つくねの鶏みぞれ仕立て",
       "brands": "伊藤ハム",
@@ -25275,6 +27277,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4901320149027",
+      "product_name": "ほぼカニ",
+      "brands": "カネテツ",
+      "quantity": "72g",
+      "ingredients_text": "魚肉(輸入)、卵白、でん粉、魚介エキス、砂糖、香味油、食塩、植物油脂、エビ調味料/加工でん粉、調味料(アミノ酸等)、pH調整剤、カロチノイド色素、(一部に卵・えび・かに・小麦・大豆を含む)〔添付カニ酢〕しょうゆ(国内製造)、魚介エキス、砂糖、醸造酢、発酵調味料、米黒酢/調味料(アミノ酸等)、(一部に小麦・大豆を含む)",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796887631,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4901320149027",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4901320149331",
       "product_name": "ほぼカニ入り海鮮厚揚げ",
       "brands": "カネテツ",
@@ -25298,6 +27314,20 @@
       "last_modified_t": 1797141808,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4901320149423",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4901320266892",
+      "product_name": "いかたこお好みスティック",
+      "brands": "カネテツデリカフーズ",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796885816,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4901320266892",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -25331,6 +27361,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4901324036903",
+      "product_name": "Ristorante Pizza tonno",
+      "brands": "Dr. Oetker",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796631107,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4901324036903",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4901325153470",
       "product_name": "粉糖",
       "brands": "Kyoritsu Foods",
@@ -25354,6 +27398,20 @@
       "last_modified_t": 1791792909,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4901325403377",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4901325404091",
+      "product_name": "ピスタチオ",
+      "brands": "共立食品",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796642546,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4901325404091",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -25396,6 +27454,20 @@
       "last_modified_t": 1793341854,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4901326044678",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4901326044746",
+      "product_name": "つぶグミwhite deop",
+      "brands": "春日井製菓",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796731796,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4901326044746",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -25555,6 +27627,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4901330407827",
+      "product_name": "ポテトチップス",
+      "brands": "Calbee",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796894837,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4901330407827",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4901330513856",
       "product_name": "ポテトチップス",
       "brands": "Calbee",
@@ -25676,6 +27762,20 @@
       "last_modified_t": 1797820665,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4901330649203",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4901330650506",
+      "product_name": "じゃがりこ辛いやつわさび醤油味 Wasabi Soy Sauce",
+      "brands": "カルビー株式会社 Calbee",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796807576,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4901330650506",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -26045,6 +28145,34 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4901335510256",
+      "product_name": "スナック菓子",
+      "brands": "Koikeya",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796744543,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4901335510256",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4901335510546",
+      "product_name": "スコーン 博多明太子",
+      "brands": "湖池屋",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796732271,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4901335510546",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4901336109466",
       "product_name": "Salty Seaweed-Flavored Rice Crackers",
       "brands": "7 Eleven",
@@ -26166,6 +28294,20 @@
       "last_modified_t": 1792991080,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4901351027219",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4901351027295",
+      "product_name": "むにょる カンロ",
+      "brands": "カンロ",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796635184,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4901351027295",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -26731,6 +28873,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4901483013241",
+      "product_name": "冷凍 ケンミン 焼ビーフン 1人前190g",
+      "brands": "ケンミン食品",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796899592,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4901483013241",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4901488212380",
       "product_name": "ミックスナッツ",
       "brands": "クラウンフーヅ",
@@ -26899,6 +29055,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4901530206749",
+      "product_name": "厚焼きたまご",
+      "brands": "Lawson",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796771068,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4901530206749",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4901530235435",
       "product_name": "たこ玉ねぎ揚",
       "brands": "紀文",
@@ -26992,6 +29162,20 @@
       "last_modified_t": 1793612515,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4901530240217",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4901530240330",
+      "product_name": "さつま揚",
+      "brands": "Kibun",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796638442,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4901530240330",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -27328,6 +29512,20 @@
       "last_modified_t": 1792291665,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4901577115004",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4901577158667",
+      "product_name": "分離液状ドレッシング",
+      "brands": "Kewpie",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796698776,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4901577158667",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -27697,6 +29895,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4901626065229",
+      "product_name": "粒より小餅 ニンク&ラー油",
+      "brands": "三幸製菓",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796898911,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4901626065229",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4901626082042",
       "product_name": "粒より小餅",
       "brands": "三幸製菓",
@@ -27804,6 +30016,20 @@
       "last_modified_t": 1797379102,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4901671301310",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4901671301334",
+      "product_name": "いちごジャム",
+      "brands": "ソントン",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796859352,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4901671301334",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -28159,6 +30385,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4901777391819",
+      "product_name": "きりっと果実",
+      "brands": "SUNTORY",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796860724,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4901777391819",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4901777400184",
       "product_name": "Popパインサイダー",
       "brands": "Suntory",
@@ -28280,6 +30520,20 @@
       "last_modified_t": 1796299644,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4901777449954",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4901777451551",
+      "product_name": "白桃",
+      "brands": "サントリー",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796886280,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4901777451551",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -28481,6 +30735,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4901777456624",
+      "product_name": "ZONE ENERGY JJK",
+      "brands": "ZONE",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796704508,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4901777456624",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4901790009227",
       "product_name": "生中華めん",
       "brands": "シマダヤ",
@@ -28504,6 +30772,20 @@
       "last_modified_t": 1792895399,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4901790069214",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4901790243171",
+      "product_name": "ゆでそば",
+      "brands": "シマダヤ",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796724332,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4901790243171",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -28616,6 +30898,20 @@
       "last_modified_t": 1793109640,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4901820471741",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4901820476173",
+      "product_name": "My Bagel ブルーベリー",
+      "brands": "Pasco",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796727994,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4901820476173",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -28742,6 +31038,20 @@
       "last_modified_t": 1795955714,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4901870125861",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4901870125953",
+      "product_name": "サラダチキン ブラックペッパー",
+      "brands": "CGC",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796639848,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4901870125953",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -29125,6 +31435,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4901940204090",
+      "product_name": "あみポテ うましお味",
+      "brands": "Seven & i",
+      "quantity": "",
+      "ingredients_text": "乾燥ポテト (外国製造)、植物油脂、ポテト風味パウダー(デキストリン、食塩、ポテトパウダー、 醤油風味調味料、酵母エキスパウダー、粉末香味油、ビーフ風味パウダー、香味油)、砂糖、食塩、 調味パウダー、しいたけパウダー、 昆布風味パウダー、かつお節エキスパウダー、昆布パウダー、かつお節風味パウダー、澱粉/加工澱粉、 トレハロース、調味料(アミノ酸等)、増粘剤(カードラン)、 炭酸Ca、香料、酸化防止剤(ビタミンE)、酸味料、 香辛料抽出物、 カラメル色素、(一部に乳成分・小 麦・牛肉・大豆・鶏肉・豚肉を含む)",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796732908,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4901940204090",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4901940204205",
       "product_name": "泉君ババカレー ウマ辛カレー味",
       "brands": "Tohato",
@@ -29405,6 +31729,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4901998380555",
+      "product_name": "ローストピスタチオ",
+      "brands": "東洋ナッツ食品",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796891602,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4901998380555",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4901998380609",
       "product_name": "素焼きアーモンド",
       "brands": "Seven & i",
@@ -29498,6 +31836,20 @@
       "last_modified_t": 1793937486,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4902046300051",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4902046433469",
+      "product_name": "魚介乾製品",
+      "brands": "よっちゃん食品工業",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796969125,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4902046433469",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -29652,6 +32004,20 @@
       "last_modified_t": 1793014136,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4902102030106",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4902102105286",
+      "product_name": "Coca-Cola Zero Sugar",
+      "brands": "Coca-Cola",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796982253,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4902102105286",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -29839,6 +32205,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4902105242971",
+      "product_name": "カップヌードル トムヤムクンヌードル",
+      "brands": "Cup Noodle",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796679459,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4902105242971",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4902105280898",
       "product_name": "Hakata Ramen",
       "brands": "Seven Eleven",
@@ -29988,6 +32368,20 @@
       "last_modified_t": 1793845076,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4902105298732",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4902105301869",
+      "product_name": "カップヌードル　こってりコク旨明太シーフード味",
+      "brands": "Nissin",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796812293,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4902105301869",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -30189,6 +32583,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4902110262698",
+      "product_name": "高たんぱくタイプ ホットケーキミックス",
+      "brands": "日清製粉",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796897829,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4902110262698",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4902110263091",
       "product_name": "青の洞窟 Piccolino あさりと帆立のラグー",
       "brands": "日清製粉ウェルナ",
@@ -30198,6 +32606,20 @@
       "last_modified_t": 1795235413,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4902110263091",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4902110263138",
+      "product_name": "トマトの果肉たっぷりのミートソース",
+      "brands": "日清製粉ウェルナ",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796785099,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4902110263138",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -30651,6 +33073,34 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4902122035211",
+      "product_name": "海苔",
+      "brands": "ニコニコのり",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796785191,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4902122035211",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4902123705212",
+      "product_name": "つけてみそかけてみそ",
+      "brands": "ナカモ",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796799765,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4902123705212",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4902124073006",
       "product_name": "Star Gummy",
       "brands": "Kirafuwa Gummy",
@@ -31099,6 +33549,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4902160315368",
+      "product_name": "クルミ",
+      "brands": "共立食品",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796706580,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4902160315368",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4902165002034",
       "product_name": "バターが香るチキンライス",
       "brands": "Maruha Nichiro",
@@ -31108,6 +33572,20 @@
       "last_modified_t": 1795929632,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4902165002034",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4902165002966",
+      "product_name": "チキンマヨネーズカツ",
+      "brands": "umios",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796961364,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4902165002966",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -31659,6 +34137,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4902181106693",
+      "product_name": "厚切ビーフジャーキー",
+      "brands": "なとり",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796803031,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4902181106693",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4902181106716",
       "product_name": "フィッシュアーモンド",
       "brands": "なとり",
@@ -31701,6 +34193,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4902184057855",
+      "product_name": "明太マヨふりかけ",
+      "brands": "ニチフリ",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796816749,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4902184057855",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4902201182515",
       "product_name": "キットカットMILO味",
       "brands": "ネスレ",
@@ -31715,6 +34221,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4902201184076",
+      "product_name": "KitKat",
+      "brands": "Nestlé",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796871982,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4902201184076",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4902201184137",
       "product_name": "KitKat薄荷朱古力味",
       "brands": "Nestlé",
@@ -31724,6 +34244,20 @@
       "last_modified_t": 1792765414,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4902201184137",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4902201184236",
+      "product_name": "KitKat いちご",
+      "brands": "Nestlé",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796628891,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4902201184236",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -31799,6 +34333,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4902201446518",
+      "product_name": "ちょこっとプロテインカフェラテ",
+      "brands": "ネスレ",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796824418,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4902201446518",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4902204001103",
       "product_name": "チキンラーメン 袋めん",
       "brands": "Nissin",
@@ -31864,6 +34412,62 @@
       "last_modified_t": 1793697663,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4902220093915",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4902220123018",
+      "product_name": "豆腐ハンバーグ",
+      "brands": "日本生活協同組合連合会",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796692365,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4902220123018",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4902220129867",
+      "product_name": "低脂肪乳Ca+Fe",
+      "brands": "日本生活協同組合連合会",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796647861,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4902220129867",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4902220178902",
+      "product_name": "お好み焼 豚玉",
+      "brands": "co-op",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796946001,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4902220178902",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4902220192540",
+      "product_name": "さつまあげ",
+      "brands": "co-op",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796638402,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4902220192540",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -32359,6 +34963,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4902402928882",
+      "product_name": "おろししょうが",
+      "brands": "House Foods",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796761885,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4902402928882",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4902402928998",
       "product_name": "旨味牛角煮カレー",
       "brands": "House Foods",
@@ -32807,6 +35425,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4902501210321",
+      "product_name": "どうぶつの森　チョコエッグ",
+      "brands": "フルタ製菓",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796976581,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4902501210321",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4902501626450",
       "product_name": "北海道産生クリーム使用 クッキー",
       "brands": "Furuta",
@@ -32947,6 +35579,34 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4902553024013",
+      "product_name": "豆小鉢 きんとき 1パック65g",
+      "brands": "フジッコ",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796815378,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4902553024013",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4902553032032",
+      "product_name": "ふっくらやわらか丹波黒黒豆",
+      "brands": "フジッコ",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796796586,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4902553032032",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4902553040099",
       "product_name": "おかず畑 いわし煮",
       "brands": "フジッコ",
@@ -32956,6 +35616,20 @@
       "last_modified_t": 1794147894,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4902553040099",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4902553042086",
+      "product_name": "朝のたべるスープ コーンチャウダー",
+      "brands": "フジッコ",
+      "quantity": "180g",
+      "ingredients_text": "コーン(分別生産流通管理済み)、乳等を主要原料とする食品(植物油、乳製品、卵黄油、でんぷん)、にんじん、大豆、ひよこ豆、赤いんげん豆、じゃがいも、胚芽押麦、砂糖、食塩、チキンエキス調味料、野菜ペースト、植物油、醸造酢、マッシュルームエキス/調味料(アミノ酸等)、酢酸(Na)、増粘剤(加工でんぷん)、グリシン、香料、ショ糖脂肪酸エステル、ビタミンC、カロテノイド色素、(一部に卵・乳成分・大豆・鶏肉を含む)",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796727998,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4902553042086",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -33191,7 +35865,7 @@
       "quantity": "",
       "ingredients_text": "",
       "country_tag": "en:japan",
-      "last_modified_t": 1793884611,
+      "last_modified_t": 1796701122,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4902586046860",
       "license": "ODbL-1.0",
@@ -33250,6 +35924,20 @@
       "last_modified_t": 1795859471,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4902586246062",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4902586253572",
+      "product_name": "鶏むね肉",
+      "brands": "プリマハム",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796731016,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4902586253572",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -33367,6 +36055,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4902586270500",
+      "product_name": "魚肉ねり製品",
+      "brands": "セブンイレブン",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796877649,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4902586270500",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4902586443256",
       "product_name": "チキンプレーン",
       "brands": "プリマハム",
@@ -33418,6 +36120,20 @@
       "last_modified_t": 1794009779,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4902586472478",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4902586478524",
+      "product_name": "ロースハム (スライス)",
+      "brands": "Beisia",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796856089,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4902586478524",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -33885,6 +36601,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4902705131064",
+      "product_name": "明治おいしいミルク紅茶",
+      "brands": "Meiji",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796788073,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4902705131064",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4902705131675",
       "product_name": "Mango Milk Protein Yogurt",
       "brands": "Savas",
@@ -34118,6 +36848,20 @@
       "last_modified_t": 1796046473,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4902715937700",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4902719824884",
+      "product_name": "焼きとんそく",
+      "brands": "丸協食産",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796799285,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4902719824884",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -34426,6 +37170,20 @@
       "last_modified_t": 1793090446,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4902720168502",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4902720169493",
+      "product_name": "クッキー&クリームミルクティー",
+      "brands": "森永乳業",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796880492,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4902720169493",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -34937,11 +37695,11 @@
     {
       "code": "4902777260693",
       "product_name": "Meltykiss プレミアムショコラ",
-      "brands": "meiji",
+      "brands": "Meiji",
       "quantity": "52g",
       "ingredients_text": "砂糖(外国製造)、植物油脂、カカオマス、全粉乳、ココアバター、ローストバターパウダー、脱脂粉乳、ココアパウダー、クリーミングパウダー/乳化剤、香料、(一部に乳成分・大豆を含む)",
       "country_tag": "en:japan",
-      "last_modified_t": 1792997964,
+      "last_modified_t": 1796901183,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4902777260693",
       "license": "ODbL-1.0",
@@ -35117,6 +37875,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4902784701240",
+      "product_name": "かみかみイカチップ",
+      "brands": "極洋",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796809014,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4902784701240",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4902807368023",
       "product_name": "まぐろ丼のたれ",
       "brands": "モランボン",
@@ -35229,6 +38001,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4902833852695",
+      "product_name": "寄せ鍋つゆ",
+      "brands": "マルトモ",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796873189,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4902833852695",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4902839606162",
       "product_name": "境川部屋が本気で作ったちゃんこ鍋つゆ 醤油味",
       "brands": "マルヱ醤油株式会社",
@@ -35308,6 +38094,20 @@
       "last_modified_t": 1797748255,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4902881419000",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4902881429719",
+      "product_name": "淡麗コクシオラーメン",
+      "brands": "明星",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796696517,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4902881429719",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -35873,6 +38673,34 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4903032244342",
+      "product_name": "Cacao Bar",
+      "brands": "ユ-ラク",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796749448,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4903032244342",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4903032244472",
+      "product_name": "ブラックサンダー ミニバー ニッ星ショコラ",
+      "brands": "有楽製菓",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796788568,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4903032244472",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4903032501117",
       "product_name": "Black Thunder",
       "brands": "Yuraku",
@@ -35915,6 +38743,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4903057096810",
+      "product_name": "芋かりんとう",
+      "brands": "横山食品",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796731889,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4903057096810",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4903065100325",
       "product_name": "めんつゆ",
       "brands": "ヤマキ",
@@ -35924,6 +38766,20 @@
       "last_modified_t": 1793928808,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4903065100325",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4903067641017",
+      "product_name": "東京たくあん浅漬べったら",
+      "brands": "ヤマサン食品",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796986923,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4903067641017",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -36391,6 +39247,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4903110819349",
+      "product_name": "はちみつブールパン",
+      "brands": "Yamazaki (山崎製パン)",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796947695,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4903110819349",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4903110866152",
       "product_name": "ランチパック デミハンバーグとピザソース&チーズ",
       "brands": "ヤマザキ",
@@ -36722,6 +39592,20 @@
       "last_modified_t": 1794183692,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4903315092561",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4903326112739",
+      "product_name": "スナック菓子",
+      "brands": "リスカ",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796798420,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4903326112739",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -37072,6 +39956,20 @@
       "last_modified_t": 1793887344,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4903333294367",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4903333297375",
+      "product_name": "Toppo Matcha",
+      "brands": "Lotte",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796791467,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4903333297375",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -37973,6 +40871,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4905132159854",
+      "product_name": "Caesar Salad Dressing",
+      "brands": "Family Mart",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796645264,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4905132159854",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4905342041017",
       "product_name": "白だし",
       "brands": "佐々長醸造",
@@ -38323,6 +41235,34 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4907320080155",
+      "product_name": "油揚げ",
+      "brands": "マック食品",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796650829,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4907320080155",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4907320100013",
+      "product_name": "生揚げ",
+      "brands": "マック食品",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796723592,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4907320100013",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4907585272043",
       "product_name": "みたらし団子",
       "brands": "藤高製菓",
@@ -38472,6 +41412,20 @@
       "last_modified_t": 1793501186,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4908013175783",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4908014011608",
+      "product_name": "牛乳",
+      "brands": "ハローズセレクション",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796681292,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4908014011608",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -39821,6 +42775,34 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4940785500028",
+      "product_name": "加熱用大粒むきえび",
+      "brands": "北島水産",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796698819,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4940785500028",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4940786002521",
+      "product_name": "ひとくち栗かの子",
+      "brands": "桜井甘精堂",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796911340,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4940786002521",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4940983250596",
       "product_name": "Chicken Meatballs",
       "brands": "Yumesaki Festival",
@@ -39830,6 +42812,20 @@
       "last_modified_t": 1793261797,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4940983250596",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4940983691177",
+      "product_name": "鍋用スープ",
+      "brands": "トリゼンフーズ",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796731111,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4940983691177",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -41011,6 +44007,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4948831003493",
+      "product_name": "ココア",
+      "brands": "第3世界ショップ",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796674930,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4948831003493",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4948831004056",
       "product_name": "有機カカオ71%チョコレート",
       "brands": "第3世界ショップ",
@@ -41067,6 +44077,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4949486706180",
+      "product_name": "バナメイえびむき身",
+      "brands": "Vマーク",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796946427,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4949486706180",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4949486706821",
       "product_name": "ピスタチオ",
       "brands": "共立食品",
@@ -41090,6 +44114,20 @@
       "last_modified_t": 1791696578,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4949486707729",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4949486707866",
+      "product_name": "茶碗蒸し",
+      "brands": "株式会社みやけ食品",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796908056,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4949486707866",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -41160,6 +44198,20 @@
       "last_modified_t": 1792102231,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4950775000032",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4950816115626",
+      "product_name": "レンジで簡単！骨とりぶりの煮付け",
+      "brands": "株式会社オーニシ",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796639765,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4950816115626",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -41361,6 +44413,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4952794818926",
+      "product_name": "生芋糸こんにゃく",
+      "brands": "ヨコオデイリーフーズ",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796871650,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4952794818926",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4952794819138",
       "product_name": "生芋こんにゃく",
       "brands": "株式会社ヨコオデイリーフーズ",
@@ -41543,6 +44609,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4953823564692",
+      "product_name": "生チョコパイ 苺の甘い癒やし",
+      "brands": "Lotte",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796889091,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4953823564692",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4953823935287",
       "product_name": "一番摘み深煎りほうじ茶",
       "brands": "ロッテ",
@@ -41566,6 +44646,20 @@
       "last_modified_t": 1792838626,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4954016711015",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4954018001725",
+      "product_name": "ぎょうざ",
+      "brands": "イートアンドフーズ",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796637510,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4954018001725",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -41706,6 +44800,20 @@
       "last_modified_t": 1792118930,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4955024160161",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4955566000239",
+      "product_name": "Quatre Quarts",
+      "brands": "Ker Cadélac",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796630502,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4955566000239",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -42159,6 +45267,34 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4960990010808",
+      "product_name": "こだわりのごぼう巻",
+      "brands": "浅角",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796805662,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4960990010808",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4960990010815",
+      "product_name": "こだわりのいか巻",
+      "brands": "有限会社 浅角",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796805631,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4960990010815",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4960990700020",
       "product_name": "海鮮三色団子",
       "brands": "有限会社浅角",
@@ -42266,6 +45402,34 @@
       "last_modified_t": 1792449159,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4961681009309",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4961971875669",
+      "product_name": "黒革命そば",
+      "brands": "池森そば",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796808522,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4961971875669",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4962020147645",
+      "product_name": "即席みそ汁",
+      "brands": "株式会社コニシ物産",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796698258,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4962020147645",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -42537,6 +45701,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4963471417677",
+      "product_name": "釜あげしらす",
+      "brands": "中辰",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796699539,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4963471417677",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4963521620750",
       "product_name": "もずくのたれ(シークヮーサー果汁入り)",
       "brands": "マルキン海産",
@@ -42705,6 +45883,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4964339003469",
+      "product_name": "Chia Seed (white)",
+      "brands": "SUPER FOODS JAPAN",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796629288,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4964339003469",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4964339102780",
       "product_name": "クリームオプライス",
       "brands": "VCON",
@@ -42803,6 +45995,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4964888901988",
+      "product_name": "しじみエキス入りひまわり種子",
+      "brands": "東海農産",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796809199,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4964888901988",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4965009004687",
       "product_name": "シェフの休日 鹿児島産黒豚のボロネーゼ",
       "brands": "ピエトロ",
@@ -42896,6 +46102,20 @@
       "last_modified_t": 1791704893,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4965458300019",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4965553123889",
+      "product_name": "尾道ラーメンチップス（ラーメン味）",
+      "brands": "砂田食品",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796797226,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4965553123889",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -43036,6 +46256,20 @@
       "last_modified_t": 1797303435,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4966316220036",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4966621042989",
+      "product_name": "紅鮭筋子塩漬",
+      "brands": "加藤水産",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796637540,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4966621042989",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -43755,6 +46989,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4970222957610",
+      "product_name": "つまみたら",
+      "brands": "(株)江戸屋",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796983365,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4970222957610",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4970267001385",
       "product_name": "浮千鳥",
       "brands": "大和天狗",
@@ -43820,6 +47068,20 @@
       "last_modified_t": 1795244555,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4970331010589",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4970331016253",
+      "product_name": "かりんとうスイーツ コーヒー味",
+      "brands": "KARINTO sweets",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796889681,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4970331016253",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -43960,6 +47222,20 @@
       "last_modified_t": 1795146478,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4970855000516",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4970855003623",
+      "product_name": "しゃぶしゃぶごま",
+      "brands": "人形町今半",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796801149,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4970855003623",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -44679,6 +47955,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4972077017310",
+      "product_name": "いわし甘露煮",
+      "brands": "菊池食品工業株式会社",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796874392,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4972077017310",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4972110320940",
       "product_name": "あわび出汁鍋つゆ（ストレートタイプ）",
       "brands": "かいや",
@@ -44870,6 +48160,20 @@
       "last_modified_t": 1791804626,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4972319933163",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4972370105820",
+      "product_name": "Huile de sésame",
+      "brands": "Jas",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796629714,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4972370105820",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -45239,6 +48543,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4973450115609",
+      "product_name": "サラダによくあう早ゆで4分マカロニ",
+      "brands": "オーマイ",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796639436,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4973450115609",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4973450148751",
       "product_name": "100% PARMESAN CHEESE",
       "brands": "みなさまのお墨付き",
@@ -45318,6 +48636,20 @@
       "last_modified_t": 1791697090,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4973460501065",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4973460501799",
+      "product_name": "ヒサノ式PFCトレーニング飯　ガパオ",
+      "brands": "シノブフーズ株式会社",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796812183,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4973460501799",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -45486,6 +48818,20 @@
       "last_modified_t": 1794886304,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4973652026475",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4973652029544",
+      "product_name": "贅沢旨味",
+      "brands": "さとの雪",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796654129,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4973652029544",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -46793,6 +50139,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4978042170851",
+      "product_name": "白花豆",
+      "brands": "三嘉食品株式会社",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796985515,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4978042170851",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4978057000723",
       "product_name": "寿するめ",
       "brands": "",
@@ -47227,6 +50587,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4979515159892",
+      "product_name": "水餃子",
+      "brands": "ヤヨイフーズ",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796720121,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4979515159892",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4979515825780",
       "product_name": "6種のチーズグラタン",
       "brands": "ヤヨイサンフーズ",
@@ -47465,6 +50839,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4980890000488",
+      "product_name": "明太子焼き鯖寿司",
+      "brands": "合同会社つくしの島源兵衛",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796890046,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4980890000488",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4981074322129",
       "product_name": "おらっち村桜えび",
       "brands": "菜花の里",
@@ -47572,6 +50960,20 @@
       "last_modified_t": 1792492052,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4982378110023",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4983053020590",
+      "product_name": "静香茶寮 お茶饅頭",
+      "brands": "土井製菓株式会社",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796687216,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4983053020590",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -47829,6 +51231,34 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4985837000507",
+      "product_name": "ごまとうふ",
+      "brands": "エステフーズ谷内",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796647881,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4985837000507",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4985837200020",
+      "product_name": "手揚げ厚揚げ",
+      "brands": "有限会社エステフーズ　ヤチ",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796819361,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4985837200020",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4986635200106",
       "product_name": "にしんいずし",
       "brands": "石田水産",
@@ -47852,6 +51282,20 @@
       "last_modified_t": 1796567394,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4986858237316",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4986858243263",
+      "product_name": "カットサラダ",
+      "brands": "ベジテック",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796796992,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4986858243263",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -48235,6 +51679,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4990939645839",
+      "product_name": "Pizza 6 fromage",
+      "brands": "Pizza de la mama",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796631106,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4990939645839",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4990998343158",
       "product_name": "Colby Jack Cheese",
       "brands": "LactyLife",
@@ -48333,6 +51791,34 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4992376010027",
+      "product_name": "サーターアンダギー",
+      "brands": "大和食品",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796805800,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4992376010027",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4992634000524",
+      "product_name": "おこげせんべい",
+      "brands": "山盛堂本舗",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796729570,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4992634000524",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4992732610076",
       "product_name": "パラちゃん",
       "brands": "佐田",
@@ -48342,6 +51828,20 @@
       "last_modified_t": 1793140771,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4992732610076",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4992866070296",
+      "product_name": "紅いもタルト",
+      "brands": "御菓子御殿",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796680815,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4992866070296",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -48515,6 +52015,34 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4994151054837",
+      "product_name": "風味調味料（かつお等）",
+      "brands": "シマヤ",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796761974,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4994151054837",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4994151055568",
+      "product_name": "こいくちしょうゆ",
+      "brands": "ハローズ",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796761706,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4994151055568",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4994151056756",
       "product_name": "いりごま [shiro]",
       "brands": "ハローズセレクション",
@@ -48599,6 +52127,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "4994375020540",
+      "product_name": "トマトジャム",
+      "brands": "沢屋",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796786286,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4994375020540",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "4994865982648",
       "product_name": "南国育ち！とうもろこし",
       "brands": "ローヤル",
@@ -48636,6 +52178,34 @@
       "last_modified_t": 1794212637,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/4996994500083",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "4997683031451",
+      "product_name": "きりたんぽ",
+      "brands": "秋田味商",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796939553,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/4997683031451",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "5019605010180",
+      "product_name": "Stem Ginger & Spice Biscuits",
+      "brands": "Grandma Wild's",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796788556,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/5019605010180",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -48818,6 +52388,20 @@
       "last_modified_t": 1793360544,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/5410126646924",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "5413121360291",
+      "product_name": "ココアトリュフ Cocoa Dusted Truffles",
+      "brands": "Belgian Harvest",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796982536,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/5413121360291",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -49117,6 +52701,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "6980386445456",
+      "product_name": "Salmon Quinoa Kale Flavoured Protein Bar",
+      "brands": "盒马",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796779365,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/6980386445456",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "7315120023918",
       "product_name": "キュアード・コールドスモークアトランティックサーモンフィレ（スライス）",
       "brands": "IKEA",
@@ -49392,6 +52990,20 @@
       "last_modified_t": 1797003022,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/8001770065161",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "8002590043315",
+      "product_name": "Biscotti integrali",
+      "brands": "Misura",
+      "quantity": "330g",
+      "ingredients_text": "Farina integrale di grano tenero 58,5%-zucchero - olio di semi di girasole - farina di frumento igrano) maltato - uova fresche pastorizzate da allevamento a terra 2,5%-fibra di frumento (grano) - fibra di avena - latte scremato in polvere - estratto di malto d'orzo - mais - inulina da cicoria-agenti lievitanti: carbonato acido di ammonio, carbonato acido di sodio - sale - aromi.",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796825805,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/8002590043315",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
@@ -49901,6 +53513,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "8901972070416",
+      "product_name": "Vanilla Wafers Flavored Cream Wafers",
+      "brands": "Dynamic's",
+      "quantity": "",
+      "ingredients_text": "SUGAR, WHEAT FLOUR, VEGETABLE PALM OIL, DEXTROSE, ARTIFICIAL VANILLA FLAVOR, EMULSIFIER - SOY LECITHIN (E 322 - PLANT ORIGIN), VEGETABLE PALM KERNEL OIL, SALT, LEAVENING AGENT - SODIUM BICARBONATE (E500(ii)), AND DOUGH CONDITIONER - SODIUM METABISULPHITE (E 223)",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796873102,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/8901972070416",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "8935012423337",
       "product_name": "333 export",
       "brands": "",
@@ -50083,6 +53709,20 @@
       "review_status": "needs_verification"
     },
     {
+      "code": "8998866601351",
+      "product_name": "Soto Instant Noodles",
+      "brands": "indomie",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796726641,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/8998866601351",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
       "code": "9002490285692",
       "product_name": "Redbull Ice",
       "brands": "Red Bull",
@@ -50134,6 +53774,20 @@
       "last_modified_t": 1792225505,
       "source": "Open Food Facts",
       "source_url": "https://world.openfoodfacts.org/product/9008684055812",
+      "license": "ODbL-1.0",
+      "halal_verified": false,
+      "review_status": "needs_verification"
+    },
+    {
+      "code": "9312726005995",
+      "product_name": "Reduced Fat Tzatziki",
+      "brands": "Chris'",
+      "quantity": "",
+      "ingredients_text": "",
+      "country_tag": "en:japan",
+      "last_modified_t": 1796628597,
+      "source": "Open Food Facts",
+      "source_url": "https://world.openfoodfacts.org/product/9312726005995",
       "license": "ODbL-1.0",
       "halal_verified": false,
       "review_status": "needs_verification"
